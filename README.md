@@ -75,6 +75,8 @@ Class | Method | HTTP request | Description
 *CalendarsApi* | [**getCalendar**](docs/Api/CalendarsApi.md#getcalendar) | **GET** /api/v1/mailboxes/{mailboxResourceId}/calendars/{calendarUuid} | Get calendar
 *CalendarsApi* | [**listCalendars**](docs/Api/CalendarsApi.md#listcalendars) | **GET** /api/v1/mailboxes/{mailboxResourceId}/calendars | List calendars
 *CalendarsApi* | [**updateCalendar**](docs/Api/CalendarsApi.md#updatecalendar) | **PUT** /api/v1/mailboxes/{mailboxResourceId}/calendars/{calendarUuid} | Update calendar
+*DraftsApi* | [**createDraft**](docs/Api/DraftsApi.md#createdraft) | **POST** /api/v1/mailboxes/{mailboxResourceId}/drafts | Create draft
+*DraftsApi* | [**updateDraft**](docs/Api/DraftsApi.md#updatedraft) | **PUT** /api/v1/mailboxes/{mailboxResourceId}/drafts/{uid} | Update draft
 *FeedbackApi* | [**submitFeedback**](docs/Api/FeedbackApi.md#submitfeedback) | **POST** /api/v1/mailboxes/{mailboxResourceId}/feedback | Submit feedback
 *FoldersApi* | [**createFolder**](docs/Api/FoldersApi.md#createfolder) | **POST** /api/v1/mailboxes/{mailboxResourceId}/folders | Create folder
 *FoldersApi* | [**deleteFolder**](docs/Api/FoldersApi.md#deletefolder) | **DELETE** /api/v1/mailboxes/{mailboxResourceId}/folders/{folder} | Delete folder
@@ -127,6 +129,9 @@ Class | Method | HTTP request | Description
 - [V1CalendarsCreateRequest](docs/Model/V1CalendarsCreateRequest.md)
 - [V1CalendarsResource](docs/Model/V1CalendarsResource.md)
 - [V1CalendarsUpdateRequest](docs/Model/V1CalendarsUpdateRequest.md)
+- [V1DraftsDraft](docs/Model/V1DraftsDraft.md)
+- [V1DraftsRequest](docs/Model/V1DraftsRequest.md)
+- [V1DraftsResource](docs/Model/V1DraftsResource.md)
 - [V1FeedbackSubmitRequest](docs/Model/V1FeedbackSubmitRequest.md)
 - [V1FolderMessagesCollection](docs/Model/V1FolderMessagesCollection.md)
 - [V1FolderMessagesDeleteBulkRequest](docs/Model/V1FolderMessagesDeleteBulkRequest.md)
